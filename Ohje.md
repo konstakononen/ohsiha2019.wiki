@@ -1,0 +1,1 @@
+Täältä löydät jokaisen luennon erikseen ja tänne kirjoitettu luentopäiväkirja. 
